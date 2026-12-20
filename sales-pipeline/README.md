@@ -19,9 +19,10 @@ This is a small demo project using a 4-row sample sales.csv (columns: id, Produc
 
 ## Example SQL queries
 
-sql
+'''sql
 -- Count clean records
 SELECT COUNT(*) FROM sales;
 
 -- Total price per product
 SELECT Product, SUM(Price) AS total_price FROM sales GROUP BY Product;
+'''
