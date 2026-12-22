@@ -15,7 +15,7 @@ python pipeline.py
 
 ## About this project
 
-This is a small demo project using a 4-row sample sales.csv (columns: id, Product, Price). The pipeline reads the CSV with Pandas, removes duplicate rows and rows with missing prices, and loads the 2 clean records into a SQLite database (sales.db).
+This project uses a sample sales.csv with 1,025 rows (columns: id, Date, Product, Region, Quantity, Price). The file includes 25 duplicate rows and 20 rows with missing prices on purpose. The pipeline cleans these with Pandas and loads the 980 clean rows into a SQLite database (sales.db). Run generate_data.py first to recreate the sample data.
 
 ## Example SQL queries
 
